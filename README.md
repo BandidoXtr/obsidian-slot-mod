@@ -1,0 +1,1 @@
+# obsidian-slot-mod
