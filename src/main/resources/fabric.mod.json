@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "obsislot",
+  "version": "${version}",
+  "name": "Obsidian Slot",
+  "description": "Con R activado, el clic derecho elige slot 8 (cristal) si apuntas a obsidiana/bedrock, o slot 9 (obsidiana) si no.",
+  "authors": ["tuusuario"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.tuusuario.obsislot.ObsidianSlotMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
